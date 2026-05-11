@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+title: "Multi-Scale Wildfire Risk Prediction in Electric Power Systems: Graph vs Non-Graph Pipelines"
+message: "If you use this repository, please cite the associated paper."
+type: software
+authors:
+  - family-names: "Khayambashi"
+    given-names: "Kamiar"
+  - family-names: "Su"
+    given-names: "Jinshun"
+  - family-names: "Yan"
+    given-names: "Sasha (Qin)"
+  - family-names: "Asadi"
+    given-names: "Somayeh"
+  - family-names: "Alemazkoor"
+    given-names: "Negin"
+preferred-citation:
+  type: article
+  title: "Multi-Scale Wildfire Risk Prediction in Electric Power Systems: Graph vs Non-Graph Pipelines"
+  authors:
+    - family-names: "Khayambashi"
+      given-names: "Kamiar"
+    - family-names: "Su"
+      given-names: "Jinshun"
+    - family-names: "Yan"
+      given-names: "Sasha (Qin)"
+    - family-names: "Asadi"
+      given-names: "Somayeh"
+    - family-names: "Alemazkoor"
+      given-names: "Negin"

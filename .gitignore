@@ -1,0 +1,55 @@
+# OS / editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+ENV/
+
+# Secrets / local config
+.env
+.env.*
+*.local
+
+# Data and artifacts
+data/private/
+artifacts/
+outputs/
+
+# Model and analysis artifacts
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.csv.gz
+*.zip
+*.7z
+*.tar
+*.gz
+*.bz2
+*.xz
+
+# Logs / temp
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
